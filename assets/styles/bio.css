@@ -1,0 +1,206 @@
+:root {
+    --bg-col: #DEB477;
+    --bord-col: #5E3202;
+    --tex-col: #6A4D43;
+}
+
+@keyframes bg-anim {
+    0% {
+        background-position: -60px;
+    }
+    50% {
+        background-position: 60px;
+    }
+    100% {
+        background-position: -60px;
+    }
+}
+
+@keyframes fade-in-slow {
+    0% {
+        opacity: 0;
+        transform: translateY(75px) scale(0.65);
+    }
+    50% {
+        opacity: 0;
+        transform: translateY(75px) scale(0.65);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(55px) scale(1);
+    }
+}
+
+@keyframes fade-in-slow-min {
+    0% {
+        opacity: 0;
+        transform: translateY(-75px) scale(0.65);
+    }
+    50% {
+        opacity: 0;
+        transform: translateY(-75px) scale(0.65);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(-55px) scale(1);
+    }
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url(/assets/images/backdrop.png);
+    background-repeat: repeat;
+    background-size: 120px, 120px;
+    font-family: "Lexend Deca", sans-serif;
+    animation: bg-anim 15s infinite;
+}
+
+body * {
+    z-index: 4;
+}
+
+body::after {
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: block;
+    background: linear-gradient(90deg, #0005 4%, #0000 12%, #0000 88%, #0005 96%);
+    pointer-events: none;
+}
+
+.pfp-img {
+    aspect-ratio: 1/1;
+    width: 320px;
+    border-radius: 100%;
+    box-shadow: 0px 0px 5px 3px #0009;
+    border: 7.2px solid var(--bord-col);
+}
+
+.header-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    padding-top: 150px;
+}
+
+.socials-div {
+  position: absolute;
+  left: calc(50vw - 40px);
+  top: 40px;
+  background: #1111;
+}
+.socials-wheel {
+  border-radius: 100%;
+  transition: transform 0.2s ease-out;
+}
+.socials-card {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background: var(--bg-col);
+  border: 5px solid var(--bord-col);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 100%;
+  left: 0;
+  top: 0;
+  transform-origin: 50% 280px; 
+  rotate: calc((var(--i) * (180deg / 6)) - 103deg);
+  transition: 220ms;
+}
+
+.socials-card:hover {
+    transform: scale(1.08);
+}
+
+.socials-card:hover::after {
+    content: attr(data-pover);
+    display: block;
+    position: absolute;
+    rotate: calc(3600deg - calc((var(--i) * (180deg / 6)) - 103deg) );
+    color: var(--tex-col);
+    background-color: var(--bg-col);
+    z-index: 6;
+    text-align: center;
+    justify-content: center;
+    padding: 5px 8px;
+    border: var(--bord-col) 2px solid;
+    border-radius: 12px;
+    transform: translateY(55px);
+    animation: fade-in-slow;
+    animation-duration: 1000ms;
+    animation-iteration-count: 1;
+}
+.inner-socials-card {
+  transform: rotate(calc(3600deg - calc((var(--i) * (180deg / 6)) - 103deg) ));
+  width: 50px;
+}
+
+section#header {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--bord-col);
+}
+
+.header-text * {
+    margin: 4px;
+}
+
+.header-text h1 {
+    font-size: 3em;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.container {
+    background-color: var(--bg-col);
+    padding: 15px;
+    border: var(--bord-col) 3px solid; 
+    color: var(--tex-col);
+    margin-top: 20px;
+    border-radius: 30px;
+}
+
+.header-desc {
+    width: min(80vw, 800px);
+}
+
+.hover {
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 1em;
+    transition: 0.4s;
+}
+
+.hover:hover::after {
+    content: attr(data-pover);
+    display: block;
+    position: absolute;
+    color: var(--tex-col);
+    background-color: var(--bg-col);
+    z-index: 6;
+    text-align: center;
+    justify-content: center;
+    padding: 5px 8px;
+    border: var(--bord-col) 2px solid;
+    border-radius: 12px;
+    transform: translateY(-55px);
+    animation: fade-in-slow-min;
+    animation-duration: 1000ms;
+    animation-iteration-count: 1;
+}
