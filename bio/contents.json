@@ -1,0 +1,103 @@
+{
+    "name":"Dvalin/AV",
+    "subtitle":"He/it | 2006 (adult) | Male",
+    "role": "Digital Artist | Pixel artist and animator at times",
+    "bio":
+        [
+            "Lorem ipsum, dolor sit amet consectetur adipisicing elit.\n",
+            "Eius facere consequatur tempora minima? Aliquid illum quos exercitationem,\n",
+            "modi ipsum error tempora non deleniti unde pariatur praesentium explicabo, repudiandae vel omnis!"
+        ],
+    "socials": [
+        {
+            "name":"ToyHouse",
+            "url":"https://toyhou.se/DvalinProductions"
+        },
+        {
+            "name":"Instagram",
+            "url":"https://www.instagram.com/dvalinproductions/"
+        },
+        {
+            "name":"Ko-Fi",
+            "url":"https://ko-fi.com/dvalinproductions/commissions"
+        }
+
+    ],
+    "art_status":[
+        {
+            "name":"Comissions",
+            "target":"Click Here!",
+            "target_url":"https://vgen.co/dvalinproductions"
+        },
+        {
+            "name":"Art Trades",
+            "target":"Ask me!",
+            "target_url":"https://discord.com/users/265972975855992834"
+        },
+        {
+            "name":"Requests",
+            "target":"Closed/Friends Only"
+        }
+    ],
+    "cards":[
+        {
+            "name":"Interests",
+            "items": [
+                "Toontown Corporate Clash",
+                "OMORI",
+                "Mario",
+                "Nintendo Consoles",
+                "Miis and Tomodachi Life",
+                "MOTHER 3 & Earthbound",
+                "Pokémon",
+                "Casualities: Unknown",
+                "Deltarune"
+            ]
+        },
+        {
+            "name":"Languages",
+            "items": [
+                "Portuguese Brazilian 🇧🇷\n> Native Speaker",
+                "American English 🇺🇸\n> B2 - Upper Intermediate",
+                "Latino Spanish 🇪🇸\n> A1 - Beginner\n###### (I understand way more than i speak though)"
+            ]
+        },
+        {
+            "name":"Tools",
+            "items":[
+                "Paint Tool Sai 2 (Drawing)",
+                "Clip Studio Paint (Drawing)",
+                "IbisPaint X (Drawing – Mobile)",
+                "Huion Kamvas 13 (Drawing tablet)",
+                "Adobe Animate (Animation)",
+                "Aseprite (Pixel Art)"
+            ]
+        }
+    ],
+    "things_about_me":[
+        {
+            "text":"I've LOVED and still LOVE cats ever since childhood! I even have one called Magnus!",
+            "subtext": "Throughout my life I've had exactly 8 pets (2 dogs, a budgerigar couple and the rest being all cats)"
+        },
+        {
+            "text":"I frequently use emoticons at the end of my sentences out of habit :] I used to be a rather dry texter unintentionally, and developed this to compensate for that ^^;"
+        },
+        {
+            "text":"I'm very into Nintendo consoles! As a kid, I've played on a Wii, and nowadays I have a Switch Lite :D",
+            "subtext": "Currently thinking of getting either a 3Ds despite the prices being high (I'm not a larper I swear), a Switch 2 or a Wii U. I'll let my financial situation decide :'("
+        },
+        {
+            "text":"Some of my special interests (I'm neurodivergent) can come and go.",
+            "subtext": "(notable examples being Toontown, Pokémon and Miis)"
+        },
+        {
+            "text":"Some of my special interests (I'm neurodivergent) can come and go.",
+            "subtext": "(notable examples being Toontown, Pokémon and Miis)"
+        },
+        {
+            "text":"Outside of commissions/business, I can actually be quite shy and asocial. (especially online). Keep that in mind"
+        }
+    ],
+    "art":[
+    ]
+}
