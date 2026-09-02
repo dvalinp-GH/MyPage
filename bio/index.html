@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dvalin's Bio</title>
+    <link rel="stylesheet" href="/assets/styles/bio.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section id="header">
+        <div class="header-wrapper card">
+            <div class="pfp-wrapper">
+                <img src="/assets/images/profile_picture.png" alt="Profile Picture" class="pfp-img">
+                <div class="socials-div">
+                    <div class="socials-wheel">
+                        <a class="socials-card" style="--i:1;" href="https://toyhou.se/DvalinProductions" data-pover="ToyHuse">
+                            <img class="inner-socials-card" src="/assets/images/icons/ToyHouse_ICO.png" alt="ToyHuse">
+                        </a>
+                        <a class="socials-card" style="--i:2;" href="https://bsky.app/profile/dvalinp.bsky.social" data-pover="BlueSky">
+                            <img class="inner-socials-card" src="/assets/images/icons/Bluesky_ICO.png" alt="BlueSky">
+                        </a>
+                        <a class="socials-card" style="--i:3;" href="https://www.instagram.com/dvalinproductions" data-pover="Instagram">
+                            <img class="inner-socials-card" src="/assets/images/icons/Instagram_ICO.png" alt="Instagram">
+                        </a>
+                        <a class="socials-card" style="--i:4;" href="https://ko-fi.com/dvalinproductions/commissions" data-pover="Ko-Fi">
+                            <img class="inner-socials-card" src="/assets/images/icons/KoFi_ICO.png" alt="Ko-Fi">
+                        </a>
+                        <a class="socials-card" style="--i:5;" href="https://artfight.net/~Dvalin" data-pover="Artfight">
+                            <img class="inner-socials-card" src="/assets/images/icons/ArtFight_ICO.png" alt="Artfight">
+                        </a>
+                        <a class="socials-card" style="--i:6;" href="https://linktr.ee/dvalinp" data-pover="More Socials">
+                            <img class="inner-socials-card" src="/assets/images/icons/MoreSocials_ICO.png" alt="More Socials">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-text">
+            <h1>Dvalin/AV</h1>
+            <p>He/it | <span id="age_hover" class="hover" data-pover="Apr 28 2006">20 in 2026</span> (Adult) | Male</p>
+            <p>Digital Artist | Pixel Artist | Sometimes animator</p>
+        </div>
+        <div class="container header-desc">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem a veniam reiciendis, iste obcaecati maiores tempore illum adipisci quasi autem! Ratione soluta aspernatur laudantium saepe. Facere fugit reiciendis repudiandae magni?
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium debitis voluptatum perferendis soluta, id, eligendi itaque hic in, dolore ab impedit fugit assumenda deleniti consequuntur iure aperiam aliquam. Eos, fugit.
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Placeat, dignissimos. In tempora magni assumenda. Hic cumque in sit, assumenda maiores quasi magni perspiciatis velit voluptas ducimus, repudiandae iusto accusamus consectetur.
+        </div>
+    </section>
+    <script>
+        let now = (new Date()), birth = (new Date('2006-04-28T12:00:00Z'))
+        age_hover.innerText = (now.getYear()-birth.getYear()) - (now.getMonth() < birth.getMonth())
+    </script>
+</body>
+</html>
