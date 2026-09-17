@@ -43,15 +43,39 @@
             <p>He/it | <span id="age_hover" class="hover" data-pover="Apr 28 2006">20 in 2026</span> (Adult) | Male</p>
             <p>Digital Artist | Pixel Artist | Sometimes animator</p>
         </div>
-        <div class="container header-desc">
+        <div class="container header-desc drop-text">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem a veniam reiciendis, iste obcaecati maiores tempore illum adipisci quasi autem! Ratione soluta aspernatur laudantium saepe. Facere fugit reiciendis repudiandae magni?
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium debitis voluptatum perferendis soluta, id, eligendi itaque hic in, dolore ab impedit fugit assumenda deleniti consequuntur iure aperiam aliquam. Eos, fugit.
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Placeat, dignissimos. In tempora magni assumenda. Hic cumque in sit, assumenda maiores quasi magni perspiciatis velit voluptas ducimus, repudiandae iusto accusamus consectetur.
         </div>
     </section>
     <script>
+        // Age
         let now = (new Date()), birth = (new Date('2006-04-28T12:00:00Z'))
         age_hover.innerText = (now.getYear()-birth.getYear()) - (now.getMonth() < birth.getMonth())
+
+        // Expansible Texts
+        let fulltexts = [];
+        [...document.querySelectorAll('.drop-text')].forEach((a,i)=>{
+            fulltexts[i] = a.textContent;
+            let div = document.createElement('div');
+            div.setAttribute('data-small','true')
+            div.classList.add('drop-text-inner');
+            div.textContent = fulltexts[i].substring(0,200000);
+            let butDiv = document.createElement('div'),
+                but = document.createElement('button');
+            but.textContent = 'Read more';
+            butDiv.append(but); butDiv.classList.add('center')
+            but.classList.add('button','dropdown');
+            a.innerHTML = '';a.append(div,butDiv);
+            but.addEventListener('click',()=>{
+                let opn = div.getAttribute('data-small')=="true"
+                //div.innerText=fulltexts[i].substring(0,200+(opn*2000))
+                div.setAttribute('data-small',(!opn))
+                but.setAttribute('data-open',opn)
+                but.innerText=opn?'Read less':'Read more'
+            })
+        })
     </script>
 </body>
 </html>
