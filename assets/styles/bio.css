@@ -74,7 +74,7 @@ body::after {
 
 .pfp-img {
     aspect-ratio: 1/1;
-    width: 320px;
+    width: 240px;
     border-radius: 100%;
     box-shadow: 0px 0px 5px 3px #0009;
     border: 7.2px solid var(--bord-col);
@@ -109,9 +109,10 @@ body::after {
   justify-content: center;
   font-weight: bold;
   border-radius: 100%;
+  z-index: 1;
   left: 0;
   top: 0;
-  transform-origin: 50% 280px; 
+  transform-origin: 50% 240px; 
   rotate: calc((var(--i) * (180deg / 6)) - 103deg);
   transition: 220ms;
 }
@@ -127,7 +128,7 @@ body::after {
     rotate: calc(3600deg - calc((var(--i) * (180deg / 6)) - 103deg) );
     color: var(--tex-col);
     background-color: var(--bg-col);
-    z-index: 6;
+    z-index: 60;
     text-align: center;
     justify-content: center;
     padding: 5px 8px;
@@ -174,6 +175,9 @@ section#header {
     color: var(--tex-col);
     margin-top: 20px;
     border-radius: 30px;
+    max-width: 640px;
+    white-space: break-spaces;
+    transition: 200ms;
 }
 
 .header-desc {
@@ -203,4 +207,61 @@ section#header {
     animation: fade-in-slow-min;
     animation-duration: 1000ms;
     animation-iteration-count: 1;
+}
+
+.button {
+    background-color: var(--bg-col);
+    padding: 4px 10px;
+    border: var(--bord-col) 3px solid; 
+    color: var(--bord-col);
+    margin-top: 15px;
+    border-radius: 50px;
+    max-width: 200px;
+    font-size: 1.12em;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    transition: 200ms;
+}
+.drop-text-inner {
+    display: flex;
+    background: linear-gradient(180deg, var(--tex-col) 99%, #0000);
+    background-clip: text;
+    color: transparent;
+    max-height: 600px;
+    transition: 1000ms, max-height 800ms ease;
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+.drop-text-inner[data-small="true"]{
+    background: linear-gradient(180deg, var(--tex-col) 50%, #0000);
+    background-clip: text;
+    max-height: 80px;
+    transition: max-height 300ms ease;
+}
+
+.button::before {
+    height: 16px;
+    width: 16px;
+    display: inline-flex;
+    color: var(--bord-col);
+    content: '';
+    background: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0zIDZMOCAxMUwxMyA2IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+);
+    margin-right: 5px;
+    transition: 328ms;
+}
+
+.button[data-open="true"]::before{
+    transform: rotate(180deg);
+}
+
+.button:hover {
+    transform: scale(1.08);
+}
+
+.center {
+    display: flex;
+    width: 100%;
+    justify-content: center;
 }
